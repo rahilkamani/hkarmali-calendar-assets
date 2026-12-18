@@ -1,0 +1,77 @@
+{
+  "month": "March",
+  "events": [
+    {
+      "date": 1,
+      "title": "Martyrdom of H. Imam Ali (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 1,
+      "title": "Moon under Scorpio till 4:27 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 2,
+      "title": "Shab-e-Qadar",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 6,
+      "title": "Mahashivratri",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 9,
+      "title": "New Moon",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 10,
+      "title": "Ramzan Eid (Eid-ul-Fitr)",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 17,
+      "title": "Yaum-e-Gham: Holy shrines destroyed by Ibn-e-Saud",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 21,
+      "title": "Tahveel-e-Navroz at 1:53 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 22,
+      "title": "Holi",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 26,
+      "title": "Good Friday",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 26,
+      "title": "Moon under Scorpio from 2:17 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 29,
+      "title": "Moon under Scorpio till 12:31 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    }
+  ]
+}

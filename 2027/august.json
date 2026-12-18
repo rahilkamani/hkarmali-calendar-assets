@@ -1,0 +1,77 @@
+{
+  "month": "August",
+  "events": [
+    {
+      "date": 2,
+      "title": "Martyrdom of H. Imam Hasan (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 2,
+      "title": "Wafat of Hazrat Rasool-e-Khuda (S.A.W.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 3,
+      "title": "New Moon",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 4,
+      "title": "Martyrdom of Janabe Mohsin Ibne Ali (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 8,
+      "title": "Wafat of Sayeda-e-Masooma-e-Qum (S.A.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 10,
+      "title": "Moon under Scorpio from 1:07 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 11,
+      "title": "Martyrdom of H. Imam Hasan Askari (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 12,
+      "title": "Moon under Scorpio till 11:34 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 12,
+      "title": "Eid-e-Zehra & Ehyaat day of H. Imam Zaman (A.T.F.S.)",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 14,
+      "title": "Banks closed",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 15,
+      "title": "Independence Day",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 15,
+      "title": "Eid-e-Milad & Parsi New Year",
+      "category": "occasion",
+      "icon": "🕌"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "month": "May",
+  "events": [
+    {
+      "date": 1,
+      "title": "Maharashtra Day",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 2,
+      "title": "Martyrdom of sons of Janabe Muslim (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 7,
+      "title": "Martyrdom of H. Imam Mohammed Taqi (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 8,
+      "title": "New Moon",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 14,
+      "title": "Martyrdom of H. Imam Mohammed Baqir (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 16,
+      "title": "Martyrdom of Janabe Muslim Ibne Aqeel (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 17,
+      "title": "Eid-uz-Zoha (Bakri Eid)",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 20,
+      "title": "Buddha Poornima",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 20,
+      "title": "Moon under Scorpio from 7:03 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 22,
+      "title": "Birthday of H. Imam Ali-un-Naqi (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 23,
+      "title": "Wafat of Sayeda-e-Zainab (S.A.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 25,
+      "title": "Eid-e-Ghadeer",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 31,
+      "title": "Eid-e-Mubahila",
+      "category": "occasion",
+      "icon": "🕌"
+    }
+  ]
+}

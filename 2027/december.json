@@ -1,0 +1,101 @@
+{
+  "month": "December",
+  "events": [
+    {
+      "date": 5,
+      "title": "Birthday of H. Imam Ali (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 6,
+      "title": "Birthday of Hazrat Abbas (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 9,
+      "title": "Birthday of H. Imam Mohammed Taqi (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 12,
+      "title": "Birthday of H. Imam Ali (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 14,
+      "title": "Martyrdom of Imam Jafar-e-Sadiq (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 15,
+      "title": "Imamat day of Imam Moosa-e-Kazim (A.S.)",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 19,
+      "title": "Birthday of Sayeda-e-Sakina (S.A.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 23,
+      "title": "Birthday of Janab-e-Ali Asgar (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 24,
+      "title": "Martyrdom of H. Imam Musa-e-Kazim (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 24,
+      "title": "Moon under Scorpio from 6:39 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 25,
+      "title": "Christmas",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 26,
+      "title": "Eid-Me'raj & Yaum-e-Be'sat",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 27,
+      "title": "Imam Husein (A.S.) started his journey from Madina to Karbala",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 27,
+      "title": "Moon under Scorpio till 3:14 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 30,
+      "title": "New Moon",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 30,
+      "title": "Birthday of Sayeda-e-Zainab (S.A.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    }
+  ]
+}

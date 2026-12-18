@@ -1,0 +1,71 @@
+{
+  "month": "November",
+  "events": [
+    {
+      "date": 1,
+      "title": "Moon under Scorpio",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 2,
+      "title": "Moon under Scorpio till 11:06 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 13,
+      "title": "Wafat of J. Ummul Baneen (S.A.), mother of H. Abbas",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 14,
+      "title": "Guru Nanak Jayanti",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 20,
+      "title": "Birthday of Sayeda-e-Fatematuz Zehra (S.A.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 26,
+      "title": "Martyrdom of H. Imam Ali Naqi (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 27,
+      "title": "Banks closed",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 27,
+      "title": "Moon under Scorpio from 12:01 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 29,
+      "title": "New Moon",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 29,
+      "title": "Moon under Scorpio till 7:47 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 30,
+      "title": "Birthday of Imam Mohammed Baqir (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    }
+  ]
+}

@@ -1,1 +1,89 @@
-
+{
+  "month": "January",
+  "events": [
+    {
+      "date": 3,
+      "title": "Birthday of Janab-e-Ali Asgar (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 3,
+      "title": "Moon under Scorpio from 3:00 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 4,
+      "title": "Martyrdom of Imam Musa-e-Kazim (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 5,
+      "title": "Wafat of H. Abu Talib (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 6,
+      "title": "Eid-Me'raj & Yaum-e-Be'sat",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 6,
+      "title": "Moon under Scorpio till 5:47 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 7,
+      "title": "Imam Husein (A.S.) started his journey from Madina to Karbala",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 10,
+      "title": "Birthday of Sayeda-e-Zainab (S.A.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 12,
+      "title": "Birthday of Imam Husein (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 14,
+      "title": "Birthday of H. Ali Akbar (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 16,
+      "title": "Birthday of H. Qasim Ibne Hasan (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 24,
+      "title": "Birthday of Imam-e-Mehdi (A.T.F.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 26,
+      "title": "Republic Day",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 30,
+      "title": "Moon under Scorpio from 9:21 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "month": "July",
+  "events": [
+    {
+      "date": 1,
+      "title": "Martyrdom of H. Imam Zainul Aabedeen (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 5,
+      "title": "20th day of martyrdom of Shohda-e-Karbala",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 12,
+      "title": "Birthday of H. Imam Musa-e-Kazim (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 14,
+      "title": "Moon under Scorpio from 6:57 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 15,
+      "title": "Wafat of Sayeda-e-Sakina (S.A.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 15,
+      "title": "30th day of martyrdom of Shohda-e-Karbala",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
+      "date": 18,
+      "title": "Martyrdom of H. Imam Ali Reza (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
+    },
+    {
+      "date": 22,
+      "title": "Moon under Scorpio till 5:39 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 25,
+      "title": "Chehlom: 40th day of martyrdom of Shohda-e-Karbala",
+      "category": "historical",
+      "icon": "📜"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "month": "September",
+  "events": [
+    {
+      "date": 4,
+      "title": "Ganesh Chaturti",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 6,
+      "title": "Moon under Scorpio from 8:47 AM",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 7,
+      "title": "Moon under Scorpio",
+      "category": "occasion",
+      "icon": "🕌"
+    },
+    {
+      "date": 8,
+      "title": "Moon under Scorpio till 6:16 PM",
+      "category": "occasion",
+      "icon": "🕌"
+    }
+  ]
+}

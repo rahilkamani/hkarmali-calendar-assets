@@ -1,1 +1,20 @@
 
+{
+  "years": [2027, 2026],
+  "months": {
+    "2027": [
+      "january",
+      "february",
+      "march",
+      "april",
+      "may",
+      "june",
+      "july",
+      "august",
+      "september",
+      "october",
+      "november",
+      "december"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "month": "September",
+  "events": [
+    {
+      "date": 1,
+      "title": "Birthday of Sayeda-e-Umme Kulsum",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 14,
+      "title": "Ganesh Chaturthi",
+      "category": "occasion",
+      "icon": "🪔"
+    },
+    {
+      "date": 20,
+      "title": "Birthday of Imam Hasan-al-Askari (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    }
+  ]
+}

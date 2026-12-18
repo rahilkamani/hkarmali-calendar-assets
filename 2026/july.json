@@ -1,0 +1,41 @@
+{
+  "month": "July",
+  "events": [
+    {
+      "date": 6,
+      "title": "10th day of martyrdom of Shohda-e-Karbala",
+      "category": "shahadat",
+      "icon": "🕯️"
+    },
+    {
+      "date": 11,
+      "title": "Martyrdom of H. Imam Zainul Abedeen (A.S.)",
+      "category": "shahadat",
+      "icon": "🕯️"
+    },
+    {
+      "date": 15,
+      "title": "20th day of martyrdom of Shohda-e-Karbala",
+      "category": "shahadat",
+      "icon": "🕯️"
+    },
+    {
+      "date": 22,
+      "title": "Birthday of H. Imam Musa-e-Kazim (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
+    },
+    {
+      "date": 25,
+      "title": "30th day of martyrdom of Shohda-e-Karbala",
+      "category": "shahadat",
+      "icon": "🕯️"
+    },
+    {
+      "date": 25,
+      "title": "Wafat of Sayeda-e-Sakina (S.A.)",
+      "category": "shahadat",
+      "icon": "🕯️"
+    }
+  ]
+}

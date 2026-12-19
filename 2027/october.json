@@ -2,36 +2,6 @@
   "month": "October",
   "events": [
     {
-      "date": 2,
-      "title": "Gandhi Jayanti",
-      "category": "historical",
-      "icon": "📜"
-    },
-    {
-      "date": 3,
-      "title": "Moon under Scorpio from 3:30 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 4,
-      "title": "Moon under Scorpio from 5:56 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 6,
-      "title": "Moon under Scorpio till 2:15 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 9,
-      "title": "Dasera",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 15,
       "title": "Martyrdom of Sayeda-e-Fatematuz Zehra (S.A.)",
       "category": "shahadat",
@@ -42,24 +12,6 @@
       "title": "Birthday of Imam Zainul Abedin (A.S.)",
       "category": "wiladat",
       "icon": "🎉"
-    },
-    {
-      "date": 29,
-      "title": "Diwali (Laxmi Pujan)",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 30,
-      "title": "Diwali (Bali Pratipada)",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 31,
-      "title": "Diwali (Bhaubeej)",
-      "category": "occasion",
-      "icon": "🕌"
     }
   ]
 }

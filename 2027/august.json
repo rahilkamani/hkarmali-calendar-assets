@@ -14,12 +14,6 @@
       "icon": "⚫"
     },
     {
-      "date": 3,
-      "title": "New Moon",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 4,
       "title": "Martyrdom of Janabe Mohsin Ibne Ali (A.S.)",
       "category": "shahadat",
@@ -32,22 +26,10 @@
       "icon": "⚫"
     },
     {
-      "date": 10,
-      "title": "Moon under Scorpio from 1:07 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 11,
       "title": "Martyrdom of H. Imam Hasan Askari (A.S.)",
       "category": "shahadat",
       "icon": "⚫"
-    },
-    {
-      "date": 12,
-      "title": "Moon under Scorpio till 11:34 AM",
-      "category": "occasion",
-      "icon": "🕌"
     },
     {
       "date": 12,
@@ -56,22 +38,22 @@
       "icon": "🕌"
     },
     {
-      "date": 14,
-      "title": "Banks closed",
-      "category": "occasion",
-      "icon": "🕌"
+      "date": 20,
+      "title": "Birthday of Rasool-e-Khuda (S.A.W.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
     },
     {
-      "date": 15,
-      "title": "Independence Day",
-      "category": "occasion",
-      "icon": "🕌"
+      "date": 20,
+      "title": "Birthday of Imam Ja'far-e-Sadiq (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
     },
     {
-      "date": 15,
-      "title": "Eid-e-Milad & Parsi New Year",
-      "category": "occasion",
-      "icon": "🕌"
+      "date": 21,
+      "title": "Birthday of Sayeda-e-Umme Kulsum (S.A.)",
+      "category": "wiladat",
+      "icon": "🎉"
     }
   ]
 }

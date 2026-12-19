@@ -2,34 +2,10 @@
   "month": "November",
   "events": [
     {
-      "date": 8,
-      "title": "Diwali (Laxmi Pujan)",
-      "category": "occasion",
-      "icon": "🪔"
-    },
-    {
-      "date": 8,
+      "date": 24,
       "title": "Wafat of J. Ummul Baneen, mother of H. Abbas",
       "category": "shahadat",
       "icon": "🕯️"
-    },
-    {
-      "date": 10,
-      "title": "Diwali (Bali Pratipada)",
-      "category": "occasion",
-      "icon": "🪔"
-    },
-    {
-      "date": 11,
-      "title": "Diwali (Bhaubeej)",
-      "category": "occasion",
-      "icon": "🪔"
-    },
-    {
-      "date": 24,
-      "title": "Guru Nanak Jayanti",
-      "category": "occasion",
-      "icon": "🪯"
     }
   ]
 }

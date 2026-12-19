@@ -2,64 +2,22 @@
   "month": "April",
   "events": [
     {
-      "date": 1,
-      "title": "Bank yearly closing",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 7,
-      "title": "Gudi Padwa",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 7,
       "title": "Birthday of H. Abu Talib (A.S.)",
       "category": "wiladat",
       "icon": "🎉"
     },
     {
-      "date": 14,
-      "title": "Dr. Ambedkar Jayanti",
-      "category": "historical",
-      "icon": "📜"
-    },
-    {
-      "date": 15,
-      "title": "Ram Navami",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 18,
-      "title": "Birthday of Imam Ali Reza (A.S.)",
-      "category": "wiladat",
-      "icon": "🎉"
-    },
-    {
-      "date": 19,
-      "title": "Mahavir Jayanti",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 23,
+      "date": 9,
       "title": "Birthday of Masuma-e-Qum (S.A.)",
       "category": "wiladat",
       "icon": "🎉"
     },
     {
-      "date": 24,
-      "title": "Banks closed",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 25,
-      "title": "Moon under Scorpio till 8:57 AM",
-      "category": "occasion",
-      "icon": "🕌"
+      "date": 19,
+      "title": "Birthday of Imam Ali Reza (A.S.)",
+      "category": "wiladat",
+      "icon": "🎉"
     }
   ]
 }

@@ -2,12 +2,6 @@
   "month": "December",
   "events": [
     {
-      "date": 5,
-      "title": "Birthday of H. Imam Ali (A.S.)",
-      "category": "wiladat",
-      "icon": "🎉"
-    },
-    {
       "date": 6,
       "title": "Birthday of Hazrat Abbas (A.S.)",
       "category": "wiladat",
@@ -56,16 +50,10 @@
       "icon": "⚫"
     },
     {
-      "date": 24,
-      "title": "Moon under Scorpio from 6:39 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 25,
-      "title": "Christmas",
-      "category": "occasion",
-      "icon": "🕌"
+      "title": "Wafat of H. Abu Talib (A.S.)",
+      "category": "shahadat",
+      "icon": "🕯️"
     },
     {
       "date": 26,
@@ -78,18 +66,6 @@
       "title": "Imam Husein (A.S.) started his journey from Madina to Karbala",
       "category": "historical",
       "icon": "📜"
-    },
-    {
-      "date": 27,
-      "title": "Moon under Scorpio till 3:14 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 30,
-      "title": "New Moon",
-      "category": "occasion",
-      "icon": "🕌"
     },
     {
       "date": 30,

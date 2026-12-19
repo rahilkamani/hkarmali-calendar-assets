@@ -2,12 +2,6 @@
   "month": "May",
   "events": [
     {
-      "date": 30,
-      "title": "Martyrdom of sons of Janabe Muslim (A.S.)",
-      "category": "shahadat",
-      "icon": "⚫"
-    },
-    {
       "date": 7,
       "title": "Martyrdom of H. Imam Mohammed Taqi (A.S.)",
       "category": "shahadat",
@@ -48,6 +42,12 @@
       "title": "Eid-e-Ghadeer",
       "category": "occasion",
       "icon": "🎉"
+    },
+    {
+      "date": 30,
+      "title": "Martyrdom of sons of Janabe Muslim (A.S.)",
+      "category": "shahadat",
+      "icon": "⚫"
     },
     {
       "date": 31,

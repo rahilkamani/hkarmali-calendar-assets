@@ -8,26 +8,8 @@
       "icon": "⚫"
     },
     {
-      "date": 1,
-      "title": "Moon under Scorpio till 4:27 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 2,
       "title": "Shab-e-Qadar",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 6,
-      "title": "Mahashivratri",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 9,
-      "title": "New Moon",
       "category": "occasion",
       "icon": "🕌"
     },
@@ -44,32 +26,14 @@
       "icon": "📜"
     },
     {
+      "date": 19,
+      "title": "Commencement of Ghaibat-e-Kubra of Imam-e-Zaman (A.T.F.S.)",
+      "category": "historical",
+      "icon": "📜"
+    },
+    {
       "date": 21,
       "title": "Tahveel-e-Navroz at 1:53 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 22,
-      "title": "Holi",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 26,
-      "title": "Good Friday",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 26,
-      "title": "Moon under Scorpio from 2:17 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 29,
-      "title": "Moon under Scorpio till 12:31 AM",
       "category": "occasion",
       "icon": "🕌"
     }

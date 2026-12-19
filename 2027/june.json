@@ -2,38 +2,14 @@
   "month": "June",
   "events": [
     {
-      "date": 6,
-      "title": "New Moon; Moharram Hijri 1449",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 16,
-      "title": "Moharram (Ashura)",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 16,
-      "title": "Martyrdom of H. Imam Husain (A.S.) and his companions",
+      "title": "ASHURA Martyrdom of H. Imam Husain (A.S.) and his companions",
       "category": "shahadat",
       "icon": "⚫"
     },
     {
-      "date": 17,
-      "title": "Moon under Scorpio from 1:21 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 18,
       "title": "Ziarat of H. Imam Husain (A.S.) and his companions",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 18,
-      "title": "Moon under Scorpio till 11:40 PM",
       "category": "occasion",
       "icon": "🕌"
     },

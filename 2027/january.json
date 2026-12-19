@@ -8,12 +8,6 @@
       "icon": "🎉"
     },
     {
-      "date": 3,
-      "title": "Moon under Scorpio from 3:00 PM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 4,
       "title": "Martyrdom of Imam Musa-e-Kazim (A.S.)",
       "category": "shahadat",
@@ -28,12 +22,6 @@
     {
       "date": 6,
       "title": "Eid-Me'raj & Yaum-e-Be'sat",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 6,
-      "title": "Moon under Scorpio till 5:47 AM",
       "category": "occasion",
       "icon": "🕌"
     },
@@ -72,18 +60,6 @@
       "title": "Birthday of Imam-e-Mehdi (A.T.F.S.)",
       "category": "wiladat",
       "icon": "🎉"
-    },
-    {
-      "date": 26,
-      "title": "Republic Day",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 30,
-      "title": "Moon under Scorpio from 9:21 PM",
-      "category": "occasion",
-      "icon": "🕌"
     }
   ]
 }

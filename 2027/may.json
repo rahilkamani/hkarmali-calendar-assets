@@ -2,13 +2,7 @@
   "month": "May",
   "events": [
     {
-      "date": 1,
-      "title": "Maharashtra Day",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 2,
+      "date": 30,
       "title": "Martyrdom of sons of Janabe Muslim (A.S.)",
       "category": "shahadat",
       "icon": "⚫"
@@ -18,12 +12,6 @@
       "title": "Martyrdom of H. Imam Mohammed Taqi (A.S.)",
       "category": "shahadat",
       "icon": "⚫"
-    },
-    {
-      "date": 8,
-      "title": "New Moon",
-      "category": "occasion",
-      "icon": "🕌"
     },
     {
       "date": 14,
@@ -44,18 +32,6 @@
       "icon": "🕌"
     },
     {
-      "date": 20,
-      "title": "Buddha Poornima",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 20,
-      "title": "Moon under Scorpio from 7:03 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 22,
       "title": "Birthday of H. Imam Ali-un-Naqi (A.S.)",
       "category": "wiladat",
@@ -71,13 +47,13 @@
       "date": 25,
       "title": "Eid-e-Ghadeer",
       "category": "occasion",
-      "icon": "🕌"
+      "icon": "🎉"
     },
     {
       "date": 31,
       "title": "Eid-e-Mubahila",
       "category": "occasion",
-      "icon": "🕌"
+      "icon": "🎉"
     }
   ]
 }

@@ -2,18 +2,6 @@
   "month": "May",
   "events": [
     {
-      "date": 1,
-      "title": "Buddha Poornima",
-      "category": "occasion",
-      "icon": "🪷"
-    },
-    {
-      "date": 1,
-      "title": "Maharashtra Day",
-      "category": "occasion",
-      "icon": "🇮🇳"
-    },
-    {
       "date": 17,
       "title": "Martyrdom of H. Imam Mohammed Taqi (A.S.)",
       "category": "shahadat",

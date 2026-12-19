@@ -27,21 +27,9 @@
     },
     {
       "date": 15,
-      "title": "Independence Day",
-      "category": "occasion",
-      "icon": "🇮🇳"
-    },
-    {
-      "date": 15,
       "title": "Martyrdom of Janabe Mohsin Ibne Ali (A.S.)",
       "category": "shahadat",
       "icon": "🕯️"
-    },
-    {
-      "date": 15,
-      "title": "Parsi New Year",
-      "category": "occasion",
-      "icon": "🎊"
     },
     {
       "date": 23,

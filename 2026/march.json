@@ -38,12 +38,6 @@
       "icon": "🌙"
     },
     {
-      "date": 19,
-      "title": "Gudi Padwa",
-      "category": "occasion",
-      "icon": "🎊"
-    },
-    {
       "date": 20,
       "title": "Tahveel-e-Navroz (8:14 PM)",
       "category": "occasion",
@@ -56,12 +50,6 @@
       "icon": "🌙"
     },
     {
-      "date": 26,
-      "title": "Ram Navmi",
-      "category": "occasion",
-      "icon": "🪔"
-    },
-    {
       "date": 28,
       "title": "Yaum-e-Gham: Holy shrines destroyed by Ibne Saud",
       "category": "historical",
@@ -72,12 +60,6 @@
       "title": "Commencement of Ghaibat-e-Kubra of Imam-e-Zaman (A.T.F.S.)",
       "category": "historical",
       "icon": "📜"
-    },
-    {
-      "date": 31,
-      "title": "Mahavir Jayanti",
-      "category": "occasion",
-      "icon": "🪷"
     }
   ]
 }

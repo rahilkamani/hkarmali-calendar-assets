@@ -2,24 +2,6 @@
   "month": "April",
   "events": [
     {
-      "date": 1,
-      "title": "Bank Yearly Closing",
-      "category": "occasion",
-      "icon": "🏦"
-    },
-    {
-      "date": 3,
-      "title": "Good Friday",
-      "category": "occasion",
-      "icon": "✝️"
-    },
-    {
-      "date": 14,
-      "title": "Dr. Ambedkar Jayanti",
-      "category": "historical",
-      "icon": "🇮🇳"
-    },
-    {
       "date": 18,
       "title": "Birthday of H. Abu Talib (A.S.)",
       "category": "wiladat",

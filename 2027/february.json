@@ -2,34 +2,10 @@
   "month": "February",
   "events": [
     {
-      "date": 2,
-      "title": "Moon under Scorpio till 9:21 AM",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
-      "date": 9,
-      "title": "New Moon",
-      "category": "occasion",
-      "icon": "🕌"
-    },
-    {
       "date": 18,
       "title": "Wafat of Janabe Khadijatul Kubra (S.A.)",
       "category": "shahadat",
       "icon": "⚫"
-    },
-    {
-      "date": 19,
-      "title": "Chhatrapati Shivaji Maharaj Jayanti",
-      "category": "historical",
-      "icon": "📜"
-    },
-    {
-      "date": 19,
-      "title": "Shab-e-Qadar",
-      "category": "occasion",
-      "icon": "🕌"
     },
     {
       "date": 23,
@@ -38,7 +14,7 @@
       "icon": "🎉"
     },
     {
-      "date": 27,
+      "date": 26,
       "title": "Shab-e-Qadar",
       "category": "occasion",
       "icon": "🕌"
@@ -47,13 +23,7 @@
       "date": 27,
       "title": "Imam Ali (A.S.) was wounded",
       "category": "historical",
-      "icon": "📜"
-    },
-    {
-      "date": 27,
-      "title": "Moon under Scorpio from 5:14 AM",
-      "category": "occasion",
-      "icon": "🕌"
+      "icon": "⚫"
     },
     {
       "date": 28,

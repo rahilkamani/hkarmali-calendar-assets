@@ -2,18 +2,6 @@
   "month": "October",
   "events": [
     {
-      "date": 2,
-      "title": "Gandhi Jayanti",
-      "category": "historical",
-      "icon": "🇮🇳"
-    },
-    {
-      "date": 20,
-      "title": "Dussehra",
-      "category": "occasion",
-      "icon": "🪔"
-    },
-    {
       "date": 26,
       "title": "Martyrdom of Sayeda-e-Fatematuz Zehra (S.A.)",
       "category": "shahadat",
